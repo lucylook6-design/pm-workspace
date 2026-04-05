@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HR智能体 — 原型导航</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { display: flex; align-items: center; justify-content: center; min-height: 100vh; background: var(--gray-100); }
+    .index-wrap { max-width: 720px; width: 100%; padding: 24px; }
+    .index-logo { text-align: center; margin-bottom: 32px; }
+    .index-logo h1 { font-size: 28px; font-weight: 800; color: var(--gray-900); }
+    .index-logo h1 span { color: var(--primary); }
+    .index-logo p { color: var(--gray-500); margin-top: 6px; font-size: 14px; }
+    .flow-title { font-size: 13px; font-weight: 600; color: var(--gray-500); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 12px; }
+    .page-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 24px; }
+    .page-link {
+      display: flex; align-items: flex-start; gap: 14px;
+      padding: 16px; background: #fff;
+      border: 1px solid var(--gray-200); border-radius: var(--radius);
+      box-shadow: var(--shadow); transition: box-shadow .15s, border-color .15s;
+      text-decoration: none; color: inherit;
+    }
+    .page-link:hover { box-shadow: var(--shadow-md); border-color: var(--primary); text-decoration: none; }
+    .page-icon { font-size: 28px; flex-shrink: 0; }
+    .page-name { font-size: 14px; font-weight: 600; color: var(--gray-800); }
+    .page-desc { font-size: 12.5px; color: var(--gray-500); margin-top: 3px; }
+    .page-req { font-size: 11.5px; color: var(--primary); margin-top: 4px; }
+    .flow-arrow { text-align: center; color: var(--gray-400); font-size: 20px; margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <div class="index-wrap">
+    <div class="index-logo">
+      <h1>HR<span>智能体</span></h1>
+      <p>AI驱动简历筛选系统 · 交互原型 v1.0</p>
+    </div>
+
+    <div class="flow-title">MVP 核心流程</div>
+    <div class="page-grid">
+      <a class="page-link" href="pages/dashboard.html">
+        <div class="page-icon">📋</div>
+        <div>
+          <div class="page-name">需求管理看板</div>
+          <div class="page-desc">多客户招聘需求列表，查看进度与状态</div>
+          <div class="page-req">US-001 · US-014</div>
+        </div>
+      </a>
+      <a class="page-link" href="pages/job-detail.html">
+        <div class="page-icon">📝</div>
+        <div>
+          <div class="page-name">招聘需求详情</div>
+          <div class="page-desc">JD管理与AI优化，配置筛选参数</div>
+          <div class="page-req">US-001 · US-002</div>
+        </div>
+      </a>
+      <a class="page-link" href="pages/resume-upload.html">
+        <div class="page-icon">📤</div>
+        <div>
+          <div class="page-name">简历上传与解析</div>
+          <div class="page-desc">批量上传简历，查看解析状态与结构化结果</div>
+          <div class="page-req">US-004 · US-008</div>
+        </div>
+      </a>
+      <a class="page-link" href="pages/screening-result.html">
+        <div class="page-icon">🎯</div>
+        <div>
+          <div class="page-name">筛选结果</div>
+          <div class="page-desc">语义初筛 + 大模型精筛排序与推荐理由</div>
+          <div class="page-req">US-009 · US-010</div>
+        </div>
+      </a>
+      <a class="page-link" href="pages/delivery.html" style="grid-column: span 2;">
+        <div class="page-icon">📨</div>
+        <div>
+          <div class="page-name">企业微信交付</div>
+          <div class="page-desc">确认推送内容，发送结构化卡片 + 简历PDF附件给甲方</div>
+          <div class="page-req">US-012</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="flow-title">用户操作流程</div>
+    <div style="background:#fff;border:1px solid var(--gray-200);border-radius:var(--radius);padding:16px 20px;font-size:13px;color:var(--gray-600);">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <span style="background:var(--primary);color:#fff;padding:4px 10px;border-radius:4px;">需求管理看板</span>
+        <span>→</span>
+        <span style="background:var(--gray-100);padding:4px 10px;border-radius:4px;">招聘需求详情</span>
+        <span>→</span>
+        <span style="background:var(--gray-100);padding:4px 10px;border-radius:4px;">简历上传与解析</span>
+        <span>→</span>
+        <span style="background:var(--gray-100);padding:4px 10px;border-radius:4px;">筛选结果</span>
+        <span>→</span>
+        <span style="background:var(--success);color:#fff;padding:4px 10px;border-radius:4px;">企业微信交付</span>
+      </div>
+    </div>
+  </div>
+  <div class="prototype-note">📐 静态原型 · 仅供演示</div>
+</body>
+</html>
